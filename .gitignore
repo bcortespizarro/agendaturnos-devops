@@ -1,0 +1,11 @@
+
+.env
+.env.local
+*.log
+__pycache__/
+.vscode/
+Thumbs.db
+.DS_Store
+*.zip
+evidencias/
+*.tar

@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgendaTurnos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>AgendaTurnos</h1>
+        <p>Portal de información y solicitud de horas médicas</p>
+    </header>
+
+    <main>
+        <section class="estado">
+            <h2>Estado general del servicio</h2>
+            <p>Servicio disponible - Entorno de desarrollo</p>
+            <a href="verificacion.html">Verificar servicio</a>
+        </section>
+
+        <section>
+            <h2>Especialidades médicas</h2>
+
+            <div class="especialidades">
+                <article>
+                    <h3>Medicina General</h3>
+                    <p>Atención médica general.</p>
+                </article>
+
+                <article>
+                    <h3>Pediatría</h3>
+                    <p>Atención médica infantil.</p>
+                </article>
+
+                <article>
+                    <h3>Odontología</h3>
+                    <p>Atención y salud dental.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Horarios disponibles</h2>
+            <p>Horarios simulados para fines académicos.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Especialidad</th>
+                        <th>Día</th>
+                        <th>Horario</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Medicina General</td>
+                        <td>Lunes</td>
+                        <td>09:00 - 12:00</td>
+                    </tr>
+                    <tr>
+                        <td>Pediatría</td>
+                        <td>Martes</td>
+                        <td>10:00 - 13:00</td>
+                    </tr>
+                    <tr>
+                        <td>Odontología</td>
+                        <td>Miércoles</td>
+                        <td>14:00 - 17:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Solicitud de hora médica</h2>
+
+            <form>
+                <label for="nombre">Nombre del paciente</label>
+                <input type="text" id="nombre"
+                       placeholder="Ingrese nombre ficticio">
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo"
+                       placeholder="correo@ejemplo.cl">
+
+                <label for="especialidad">Especialidad</label>
+                <select id="especialidad">
+                    <option>Medicina General</option>
+                    <option>Pediatría</option>
+                    <option>Odontología</option>
+                </select>
+
+                <label for="fecha">Fecha de atención</label>
+                <input type="date" id="fecha">
+
+                <button type="button">Solicitar hora</button>
+
+                <p class="aviso">
+                    Formulario demostrativo. No almacena ni envía datos.
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>AgendaTurnos | Proyecto académico DevOps - Semana 8</p>
+    </footer>
+
+</body>
+</html>

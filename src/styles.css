@@ -1,0 +1,125 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f5f7;
+    color: #263238;
+}
+
+header {
+    background-color: #087e8b;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px #00000012;
+}
+
+h2 {
+    color: #087e8b;
+}
+
+.estado {
+    background-color: #e5f5e9;
+    border-left: 5px solid #28a745;
+}
+
+.estado p {
+    color: #217a35;
+    font-weight: bold;
+}
+
+a {
+    color: #087e8b;
+}
+
+.especialidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+article {
+    flex: 1 1 200px;
+    background-color: #eaf6f8;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #087e8b;
+    color: white;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #087e8b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #05616b;
+}
+
+.aviso {
+    color: #666666;
+    font-size: 13px;
+}
+
+footer {
+    background-color: #087e8b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,10 @@
+
+.git
+.github
+evidencias
+.vscode
+.env
+.env.*
+*.log
+*.zip
+README.md

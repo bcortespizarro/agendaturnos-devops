@@ -1,0 +1,21 @@
+
+services:
+  web:
+    # Construcción de la imagen desde el Dockerfile
+    build:
+      context: .
+
+    image: agendaturnos:1.0
+    container_name: agendaturnos-web
+
+    # Puerto local y puerto interno de Nginx
+    ports:
+      - "8080:80"
+
+    # Verificación automática del servicio
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/verificacion.html"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
